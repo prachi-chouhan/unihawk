@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boston House Price Predictor</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Boston House Price Predictor</h1>
+            <p>Enter the house details below to get an estimated price prediction</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <form id="predictionForm" class="prediction-form">
+            <div class="form-grid">
+                <!-- Input fields will be dynamically added here -->
+            </div>
+            
+            <button type="submit">Get Price Prediction</button>
+            
+            <div class="error-message"></div>
+            
+            <div class="result">
+                <h2>Estimated House Price</h2>
+                <div class="predicted-price">$0.00k</div>
+                <p>This is an estimated price based on the provided features.</p>
+            </div>
+        </form>
+    </main>
+
+    <script src="static/script.js"></script>
+</body>
+</html>

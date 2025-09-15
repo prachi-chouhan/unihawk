@@ -1,0 +1,21 @@
+{
+  "model_name": "Gradient Boosting",
+  "validation_rmse": 2.267648562952177,
+  "validation_r2": 0.9428630843129673,
+  "training_date": "2025-09-15 05:17:30",
+  "features": [
+    "crim",
+    "zn",
+    "indus",
+    "chas",
+    "nox",
+    "rm",
+    "age",
+    "dis",
+    "rad",
+    "tax",
+    "ptratio",
+    "black",
+    "lstat"
+  ]
+}
